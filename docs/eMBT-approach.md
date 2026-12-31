@@ -10,11 +10,11 @@ These models are understandable to both technical and non-technical stakeholders
 
 ---
 
-**Why Intent-Driven eMBT Matters**
-
-Written requirements often leave important details unclear or missing. With eMBT, teams use visual models to explore intended behaviour, question assumptions and uncover risks while requirements are still being discussed.
-
-These models stimulate communication and collaboration between business and technical stakeholders, helping them develop a shared understanding of what the system is supposed to do before development begins.
+> **Why Intent-Driven eMBT Matters**
+>
+> Written requirements often leave important details unclear or missing. With eMBT, teams use visual models to explore intended behaviour, question assumptions and uncover risks while requirements are still being discussed.
+>
+> These models stimulate communication and collaboration between business and technical stakeholders, helping them develop a shared understanding of what the system is supposed to do before development begins.
    
 > *This is how you shift from a late quality stamp of approval to building correct specifications from day one.*
 
