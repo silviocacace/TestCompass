@@ -30,8 +30,9 @@ Instead of treating models purely as technical inputs for automated scripts, eMB
 - **Clarity Before Code:** By visualizing workflows and intent before development starts, teams uncover misunderstandings when they are still fast and cheap to fix.
 - **Intent Over Output:** Test generation is a natural outcome of a validated model, but the true value lies in revealing stakeholder intent and capturing shared insights while building the model.
 
-> **Key Takeaway**  
-> eMBT is not just a test design technique. It is an intentional, collaborative mindset that makes thinking visible early, ensuring teams build the right thing from day one.
+> **Key Takeaway**
+>
+> eMBT is more than a test design technique. It is a collaborative approach that helps teams make their thinking visible, challenge assumptions, explore risks and develop shared understanding of intended behaviour early in development.
 
 ---
 
@@ -73,7 +74,7 @@ TestCompass enhances this phase with AAMR (AI-Assisted Model Reflection), acting
 ---
 
 ### 3. Coverage Phase
-Once the model is validated, test scenarios and specifications are automatically derived based on the selected mathematical coverage strategy.
+Once the model has been reviewed and refined, test scenarios can be automatically generated based on the selected model coverage criterion.
 
 The following coverage levels are available:
 
@@ -88,13 +89,13 @@ By defining test data and preconditions within node details, TestCompass automat
 ---
 
 ### 4. Checking Phase
-The generated coverage-based test scenarios serve as the design blueprint for test execution, whether executed manually, via automated scripts, or a combination of both. 
+The generated coverage-based test scenarios provide a structured starting point for testing. They help testers investigate system behaviour and evaluate the results, while leaving room for further exploration, observation and critical thinking.
 
 While TestCompass focuses entirely on modelling, coverage, and systematic test design, it feeds your execution workflow by exporting ready-to-use artifacts:
 - **Test Management:** export detailed test cases and decision matrices directly into Excel, CSV, Azure DevOps, Jira, Zephyr, or Xray.
 - **Test Automation:** export coverage-derived Gherkin `.feature` files directly into automation frameworks like Cucumber, Reqnroll, SpecFlow, Playwright, or Cypress.
 
-The goal is to verify that the actual implementation reflects stakeholder intent and to gain insight into release readiness.
+The goal is to investigate whether the actual system behaviour is consistent with the intended behaviour, identify problems and provide useful information about product risks.
 
 ---
 
@@ -115,12 +116,13 @@ This eliminates manual scenario maintenance, prevents drift between specificatio
 
 eMBT helps teams:
 
-- capture true business intent early and remove ambiguities before development begins
-- foster shared understanding and improve collaboration between business and IT
-- identify risks and missing behaviour sooner, avoiding hidden assumptions
-- design coverage-based tests automatically directly from visual behavioural models
-- manage change effortlessly through single-click model updates and automated impact analysis
-- reduce rework and avoid bugs in production
+- explore intended behaviour and clarify business intent early
+- stimulate collaboration and communication between technical and non-technical stakeholders
+- build shared understanding through simple, readable visual models
+- challenge assumptions and uncover potential risks and missing behaviour
+- generate systematic test scenarios based on selected model coverage criteria
+- understand the impact of changes and maintain test scenarios more effectively
+- reduce misunderstandings and the risk of costly rework later in development
 
 ---
 
@@ -138,7 +140,7 @@ In addition, TestCompass provides built-in AI capabilities to enhance reasoning:
 - **AAMC (AI-Assisted Model Creation):** jumpstart modelling from natural language requirements (text-based formats).  
   ➡️ **Learn more:** [AAMC Documentation](aamc.md)
 
-- **AAMR (AI-Assisted Model Reflection):** acts as a critical partner to uncover hidden risks, missing logic, and open ends.  
+- **AAMR (AI-Assisted Model Reflection):** encourages critical thinking by asking questions about the model and helping users reflect on their answers.  
   ➡️ **Learn more:** [AAMR Documentation](aamr.md)
 
 ---
