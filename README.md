@@ -1,6 +1,10 @@
 # TestCompass Documentation
 
-Welcome to the official documentation repository for **TestCompass**, an Intent-Driven early Model-Based Testing (eMBT) platform designed to help teams reason clearly, uncover risks early, and build shared understanding before code is written.
+Welcome to the official documentation for **TestCompass**, a Model-Based Testing tool built around the early Model-Based Testing (eMBT) approach.
+
+TestCompass helps teams explore intended behaviour, challenge assumptions, uncover risks and build shared understanding early in development. Using simple visual models that are readable for both technical and non-technical stakeholders, it stimulates collaboration and communication while supporting systematic test scenario generation, coverage and impact analysis.
+
+New to Model-Based Testing? Read [What is Model-Based Testing? Beyond Test Cases](https://www.compass-testservices.com/what-is-model-based-testing-and-why-understanding-m eMBT.
 
 ---
 
