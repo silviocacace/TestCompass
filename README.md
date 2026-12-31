@@ -4,7 +4,7 @@ Welcome to the official documentation for **TestCompass**, a Model-Based Testing
 
 TestCompass helps teams explore intended behaviour, challenge assumptions, uncover risks and build shared understanding early in development. Using simple visual models that are readable for both technical and non-technical stakeholders, it stimulates collaboration and communication while supporting systematic test scenario generation, coverage and impact analysis.
 
-New to Model-Based Testing? Read [What is Model-Based Testing? Beyond Test Cases]([https://www.compass-testservices.com](https://www.compass-testservices.com/what-is-model-based-testing-and-why-understanding-matters/) for an introduction to MBT and the thinking behind eMBT.
+New to Model-Based Testing? Read [What is Model-Based Testing? Beyond Test Cases]([https://www.compass-testservices.com])(https://www.compass-testservices.com/what-is-model-based-testing-and-why-understanding-matters/) for an introduction to MBT and the thinking behind eMBT.
 
 ---
 
