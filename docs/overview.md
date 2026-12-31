@@ -11,7 +11,7 @@ Using visual models that are readable for both technical and non-technical stake
 
 This overview explains the fundamental value of TestCompass, the principles behind early Model-Based Testing (eMBT), and how the platform supports a structured, collaborative testing workflow.
 
-New to Model-Based Testing? Read [What is Model-Based Testing? Beyond Test Cases](https://www.compass-testservices.com) for an introduction to MBT and the thinking behind eMBT.
+New to Model-Based Testing? Read [What is Model-Based Testing? Beyond Test Cases]([https://www.compass-testservices.com])(https://www.compass-testservices.com/what-is-model-based-testing-and-why-understanding-matters/) for an introduction to MBT and the thinking behind eMBT.
 
 ---
 
