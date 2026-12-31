@@ -2,7 +2,11 @@
 
 # early Model-Based Testing (eMBT)
 
-Early Model-Based Testing (eMBT) is a collaborative testing approach that helps teams build a shared understanding of requirements early in the development lifecycle. It does much more than just speed up test design. eMBT stimulates critical thinking and communication between business and technical stakeholders. Discovering misunderstandings, ambiguities, or missing details early helps prevent costly defects later.
+Model-Based Testing (MBT) uses models to support testing activities, including the systematic derivation of test scenarios.
+
+Early Model-Based Testing (eMBT) builds on this approach by using simple, readable visual models to explore intended behaviour, challenge assumptions, uncover risks and build shared understanding early in development.
+
+These models are understandable to both technical and non-technical stakeholders, stimulating collaboration, communication and critical thinking.
 
 ---
 
