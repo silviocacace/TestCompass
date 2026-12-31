@@ -10,9 +10,12 @@ These models are understandable to both technical and non-technical stakeholders
 
 ---
 
-> **Why Intent-Driven eMBT Matters**  
-> Traditional testing often checks *what is written* in specifications, even if those requirements miss important details. Intent-Driven eMBT supported by TestCompass ensures teams uncover and validate *what business stakeholders actually meant*. By visually modelling system behaviour during early design, you do not just capture specifications, you actively explore them. This exposes risks, missing logic, wrong assumptions, and contradictions early, ensuring everyone shares the same understanding before a single line of code is written.  
->   
+**Why Intent-Driven eMBT Matters**
+
+Written requirements often leave important details unclear or missing. With eMBT, teams use visual models to explore intended behaviour, question assumptions and uncover risks while requirements are still being discussed.
+
+These models stimulate communication and collaboration between business and technical stakeholders, helping them develop a shared understanding of what the system is supposed to do before development begins.
+   
 > *This is how you shift from a late quality stamp of approval to building correct specifications from day one.*
 
 ---
