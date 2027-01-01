@@ -1,8 +1,10 @@
 # TestCompass Documentation
 
-Welcome to the official documentation for **TestCompass**, an early Model-Based Testing (eMBT) platform designed to help teams reason clearly, uncover risks early, and build shared understanding before code is written.
+Welcome to the official documentation for **TestCompass**, an **Intent-Driven Model-Based Testing tool** built around the early Model-Based Testing (eMBT) approach.
 
-Testing tools are everywhere, but most focus purely on automation or test execution. Few tools help teams think deeply about test design itself: exploring assumptions, uncovering edge cases, and understanding how a system behaves *before* test cases are created. **That is exactly what TestCompass does.**
+TestCompass helps teams explore intended behaviour, challenge assumptions, uncover risks and build shared understanding early in development. Using simple visual models that are readable for both technical and non-technical stakeholders, it stimulates collaboration, communication and critical thinking before formal test design begins.
+
+Unlike tools that mainly focus on test execution or automation, TestCompass supports the thinking and exploration behind testing. It also provides AI-assisted modelling, systematic test scenario generation, coverage and impact analysis.
 
 <p align="center">
   <img src="TestCompass.jpg" alt="TestCompass Platform" width="550" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
@@ -10,8 +12,13 @@ Testing tools are everywhere, but most focus purely on automation or test execut
 
 ---
 
-> **Core Purpose & Philosophy**  
-> Requirements often describe only the happy path. While AI can generate test cases from text in seconds, speed alone cannot replace understanding. If initial requirements miss key business logic, fast test generation simply multiplies those gaps. TestCompass combines practical testing experience with modern AI assistance, focusing on **Intent-Driven early Model-Based Testing**. By capturing true stakeholder intent early, TestCompass turns implicit assumptions into explicit, coverage-driven test suites.
+> **Core Purpose & Philosophy**
+>
+>Intent-Driven early Model-Based Testing (eMBT) starts with understanding what stakeholders intend, rather than simply accepting what has been written in requirements.
+>
+> TestCompass supports early Model-Based Testing (eMBT) by helping teams explore this behaviour through simple, readable visual models. These models encourage discussion, help uncover risks and support shared understanding of intent before development begins.
+>
+> AI-Assisted Model Creation (AAMC) helps teams create an initial model, while AI-Assisted Model Reflection (AAMR) encourages further questioning and exploration. From the reviewed model, TestCompass can generate systematic test scenarios based on selected coverage criteria.
 
 ---
 
@@ -73,7 +80,7 @@ Written requirements rarely cover all edge cases. Visualizing this workflow in T
 - *What is the exact system state if cancellation fails mid-process?*
 - *Is reserved inventory released immediately upon cancellation?*
 
-Addressing these types of questions during refinement turns implicit assumptions into shared knowledge and leads to complete, coverage-based test suites.
+Discussing these questions during refinement helps teams uncover assumptions, explore risks and develop a shared understanding of intended behaviour. The resulting model can then support systematic, coverage-based test scenario generation.
 
 ---
 
@@ -104,5 +111,6 @@ Today, eMBT is applied in professional corporate environments and incorporated i
 
 ---
 
-> **Summary**  
-> Explore the topics above to master **Intent-Driven early Model-Based Testing**, from capturing true stakeholder intent in your first model draft to generating complete, coverage-based test suites.
+> > **Summary**
+>
+> TestCompass supports early Model-Based Testing by connecting visual modelling, collaboration, AI-assisted exploration and systematic test design. It helps teams understand intent, question assumptions, uncover risks and build shared understanding, while supporting test scenario generation, coverage and impact analysis.
