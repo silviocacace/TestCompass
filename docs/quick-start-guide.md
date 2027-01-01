@@ -1,28 +1,30 @@
-[← Back to Documentation Index](index.md)
-
 # Quick Start Guide (QSG)
 
-For a guided, hands-on introduction and your first steps with TestCompass, use the interactive **Quick Start Guide** available directly inside the application via the **Help menu**
+New to TestCompass? The interactive Quick Start Guide helps you get started with visual modelling and test scenario generation using the early Model-Based Testing (eMBT) approach.
 
-> **Core Purpose**  
-> While this documentation explains the *why* and the *what* behind eMBT, the in-app Quick Start Guide provides hands-on guidance on *how* to use the interface and build your very first model.
+You can access the guide directly inside TestCompass through the **Help menu (?)**.
+
+> **Core Purpose**
+>
+> While this documentation explains the ideas and principles behind eMBT, the in-app Quick Start Guide provides practical, step-by-step instructions for using TestCompass and creating your first test model.
 
 ---
 
 ## How the Quick Start Guide Relates to This Documentation
 
-- **Quick Start Guide (In-App):** Explains the *how* — practical, step-by-step instructions for using the TestCompass user interface, creating your first model, using AI-fetures, generating test scenarios, use the impact analysis feature, etc.
-- **GitHub Documentation (This site):** Explains the *why* and the *what* — conceptual guidance, detailed features, eMBT philosophy, integration guidelines, and AI-assisted capabilities (AAMC & AAMR).
+- **Quick Start Guide (In-App):** Practical instructions for using the TestCompass interface, creating and refining visual test models, exploring AI-assisted features (AAMC and AAMR), generating test scenarios and using impact analysis.
+- **GitHub Documentation (This Site):** Background information about early Model-Based Testing, the eMBT approach, behavioural modelling, test coverage, impact analysis, integrations and AI-assisted capabilities.
 
-Together, they provide everything you need to master TestCompass, from your very first click to advanced continuous testing workflows.
+Together, they help users get started with TestCompass and explore its capabilities in more detail.
 
 ---
 
->  **Key Takeaway**  
-> Start with the in-app Quick Start Guide for hands-on UI familiarity, and use this documentation library to dive deeper into the core concepts, workflows, and advanced capabilities of TestCompass.
+> **Key Takeaway**
+>
+> Start with the in-app Quick Start Guide to learn how TestCompass works, and use this documentation to understand the concepts, workflows and capabilities behind Intent-Driven early Model-Based Testing.
 
 ---
 
 ## Navigation
 
-⬅️ **[Back to Documentation Index](index.md)**
+⬅️ **Back to Documentation Index**
