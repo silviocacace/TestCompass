@@ -2,7 +2,13 @@
 
 # Mermaid Import & Export
 
-Mermaid import and export in TestCompass help teams exchange models across documentation, development, and quality engineering workflows. Because Mermaid is an open, text-based notation, it supports transparent collaboration, version control, and clear code reviews in Git.
+TestCompass is an Intent-Driven Model-Based Testing tool that supports Mermaid import and export as part of the early Model-Based Testing (eMBT) approach.
+
+With TestCompass, teams can import supported Mermaid flowcharts into visual behavioural test models, review their structure and use them for systematic test scenario generation. Models created in TestCompass can also be exported to Mermaid syntax for documentation, collaboration and version control in Git.
+
+This makes it easier to connect visual Model-Based Testing with existing documentation and development workflows, while keeping models understandable for both technical and non-technical stakeholders.
+
+---
 
 > **Core Purpose**  
 > Mermaid serves as a text-based interchange format, enabling teams to embed visual models in documentation and track version changes in Git while maintaining clear modelling rules needed for coverage.
@@ -27,12 +33,14 @@ By supporting Mermaid as an interchange format, TestCompass eliminates manual re
 
 ## Import: From Text Diagram to Testable Model
 
-When importing a Mermaid diagram, TestCompass automatically converts the diagram into a structured eMBT model. During import, TestCompass:
+When importing a supported Mermaid flowchart, TestCompass converts the diagram into a visual eMBT model. Unsupported elements or violations of TestCompass modelling rules are highlighted for review before the model can be used reliably for test scenario generation.
+
+During import, TestCompass:
 
 - interprets nodes and transitions according to explicit eMBT semantics
 - validates the model structure and highlights logical inconsistencies
 - preserves incomplete or ambiguous paths for review
-- prevents hidden logic or implicit decision branches from being introduced
+- highlights missing or unclear decision branches rather than automatically inventing behaviour
 
 TestCompass imports Mermaid flowcharts (`flowchart TD`, `flowchart LR`, and so on). Other diagram types, such as `sequenceDiagram` or `classDiagram`, cannot be imported.
 
@@ -74,6 +82,8 @@ To support this conversion process, James Bach created a Claude Code skill that 
 
 This community-contributed resource is particularly useful when adapting complex legacy diagrams or external Mermaid definitions for import into TestCompass.
 
+[Download James Bach Claude Code Skill](https://github.com/silviocacace/TestCompass/blob/master/tools/testcompass-claude-code-skill
+
 🔗 **[Download James Bach Claude Code Skill](https://github.com/silviocacace/TestCompass/blob/master/tools/testcompass-claude-code-skill.zip)**
 
 *Special thanks to James Bach for creating and sharing this skill with the TestCompass community.*
@@ -84,9 +94,11 @@ This community-contributed resource is particularly useful when adapting complex
 
 ## Import Resilience & Validation Rules
 
-When importing a Mermaid diagram, TestCompass adopts a **best-effort approach**. It will always attempt to import as much of your diagram structure as possible, even if the input contains syntax errors, unsupported elements, or violates internal model rules. 
+When importing a valid Mermaid flowchart, TestCompass uses a best-effort approach to preserve as much of the diagram structure as possible, even when unsupported elements or model rule violations are present.
 
-Instead of rejecting the import entirely, TestCompass will flag problematic areas using visual warnings (such as exclamation marks on nodes or links) and provide a clear summary of what needs attention. 
+If the Mermaid syntax itself cannot be parsed, the import fails and no model is created. TestCompass then provides information about the syntax error so the diagram can be corrected.
+
+When the Mermaid syntax is valid but the diagram contains unsupported elements or violates TestCompass modelling rules, the diagram is still imported. Problematic areas are flagged with visual warnings (such as exclamation marks on nodes or links), and TestCompass provides a summary of what needs attention.
 
 To ensure your imported model is fully compliant and ready for the TestCompass workflow, TestCompass evaluates the structure against the following core **Model Rules**:
 
