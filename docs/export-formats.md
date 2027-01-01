@@ -134,8 +134,7 @@ For more information, see:
 ---
 
 > **Key Takeaway**
->
-> TestCompass connects visual Model-Based Testing with existing testing workflows. By exporting behavioural models and generated test scenarios in different formats, teams can share their work, support collaboration and continue testing using their preferred tools.****
+> TestCompass connects visual Model-Based Testing with existing testing workflows. By exporting behavioural models and generated test scenarios in different formats, teams can share their work, support collaboration and continue testing using their preferred tools.
 
 ---
 
