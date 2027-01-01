@@ -2,7 +2,9 @@
 
 # Impact Analysis
 
-Impact analysis in TestCompass helps teams understand how changes in requirements affect existing behaviour, models, and generated test scenarios. Because requirements evolve continuously, impact analysis ensures that test scenarios remain accurate, relevant, and aligned with the system's current state.
+Impact analysis is an important capability in Model-Based Testing (MBT). In TestCompass, it helps teams understand how changes in requirements and intended system behaviour affect existing test models and generated test scenarios.
+
+As part of the early Model-Based Testing (eMBT) approach, impact analysis supports test maintenance by identifying which scenarios have been added, removed, updated or remain unchanged. This helps testers evaluate the consequences of change and identify where further investigation may be needed.
 
 > **Core Purpose**  
 > When behaviour changes, the model changes, and therefore the test scenarios change as well. Impact analysis automatically tracks these changes to prevent unnecessary rework and reduce maintenance overhead.
