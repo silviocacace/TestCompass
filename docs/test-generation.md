@@ -2,10 +2,14 @@
 
 # Test Generation
 
-Test generation in TestCompass is based on the principle that explicit behavioural models enable systematic, reproducible, and risk-aligned testing. Once a model has been validated and reviewed, TestCompass can automatically generate test scenarios using a selected coverage strategy.
+TestCompass is an Intent-Driven Model-Based Testing tool that supports systematic test scenario generation from visual behavioural models.
+
+As part of the early Model-Based Testing (eMBT) approach, teams first explore intended behaviour, challenge assumptions, uncover risks and build shared understanding. Once the model has been reviewed and refined, TestCompass can automatically generate test scenarios based on a selected model coverage strategy.
+
+---
 
 > **Core Purpose**  
-> Test generation transforms validated behavioural models into systematic, reproducible test scenarios, ensuring your test suite covers the right decisions, paths, and risk levels without manual rewriting.
+> Model-based test generation derives structured test scenarios from explicit behavioural models. TestCompass uses coverage criteria to determine which nodes, transitions and paths are represented in the generated test set, helping teams design tests systematically and understand the coverage achieved within the model.
 
 This page explains the conceptual foundations of test generation and describes the coverage forms supported by TestCompass.
 
@@ -31,7 +35,7 @@ TestCompass distinguishes between two types of scenarios:
 - **Abstract test scenarios:** generated directly from the model. They describe the logical flow and help teams understand behaviour, explore ideas, and ask questions.
 - **Concrete test scenarios:** created when preconditions, data, or concrete values are added. These scenarios are executable and suitable for manual or automated testing.
 
-This separation ensures clarity: the model defines behaviour, while concrete details are added only when needed.
+This separation allows teams to explore and review behaviour at an abstract level before adding the concrete data, preconditions and expected results needed for test execution.
 
 ---
 
@@ -99,6 +103,8 @@ Rather than applying the same coverage strategy across an entire system, teams u
 - **Medium Risk (PRA Medium):** apply Edge Coverage (EC) to guarantee that every decision outcome and branch transition is exercised at least once.
 - **Low Risk (PRA Low):** apply lightweight Node Coverage (NC) to confirm basic functional execution without over-engineering test suites.
 
+These coverage strategies are examples of how teams may align model coverage with product risks. The appropriate level depends on the context, the nature of the risks and the testing objectives. Higher model coverage does not automatically mean that all relevant product risks have been addressed.
+
 ### Adjusting Scope When Time is Tight
 When a release deadline approaches and time or capacity is limited, eMBT lets you adjust your test scope on the fly:
 
@@ -132,7 +138,7 @@ Exports include:
 
 ## Relationship to Modelling
 
-The quality of generated tests depends directly on the quality of the model. Clear decisions, explicit boundaries, and well-defined outcomes lead to stronger and more meaningful test scenarios.
+The value of model-based test generation depends on how well the model represents the team's current understanding of intended behaviour. Clear decisions, explicit expected results and reviewed assumptions support meaningful test scenario generation, while modelling itself helps teams discover uncertainties and potential risks before test design begins.
 
 ➡️ **Learn more:** [Modelling](modelling.md)
 
@@ -158,7 +164,7 @@ This keeps test suites aligned with evolving behaviour.
 ---
 
 > **Key Takeaway**  
-> Test generation in TestCompass ensures that testing is systematic, transparent, and grounded in explicit behavioural understanding rather than hidden assumptions.
+> TestCompass connects Intent-Driven early Model-Based Testing with systematic test scenario generation. By combining visual behavioural modelling, selected coverage criteria and risk-informed decisions, teams can generate structured test scenarios while keeping critical thinking and shared understanding at the centre of testing.
 
 ---
 
