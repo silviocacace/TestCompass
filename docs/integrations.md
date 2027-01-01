@@ -1,11 +1,16 @@
 [← Back to Documentation Index](index.md)
 
 # Integrations
+TestCompass is an Intent-Driven Model-Based Testing tool built around the early Model-Based Testing (eMBT) approach. It supports integration with existing test management and development workflows through structured exports, including Excel, CSV and Gherkin feature files.
 
-TestCompass integrates with widely used test management and development platforms to support a smooth, traceable workflow from modelling to execution. Integrations ensure that generated test scenarios, decision tables, and feature files can be used directly in existing toolchains without manual rewriting.
+Teams can use generated test scenarios and test designs with tools such as Azure DevOps, Jira, Zephyr and Xray, without having to replace their existing test management or execution tools.
+
+This allows TestCompass to focus on what it was designed for: exploring intended behaviour, supporting critical thinking, uncovering risks and building shared understanding through visual modelling, while connecting systematic test design with existing testing workflows.
+
+---
 
 > **Core Purpose**  
-> TestCompass focuses on modelling, reasoning, and test generation, while execution and reporting are delegated to the tools your team already uses, ensuring a seamless fit into your existing toolchain.
+> TestCompass focuses on behavioural modelling, AI-assisted exploration, test scenario generation, coverage and impact analysis. Through structured export formats, teams can transfer generated test artefacts into compatible test management and automation tools, while keeping their existing workflows.
 
 This page explains the role of integrations and how TestCompass fits into modern development ecosystems.
 
@@ -27,7 +32,7 @@ TestCompass focuses on producing clean, structured, open artefacts that external
 
 ## Supported Platforms
 
-TestCompass integrates conceptually with the following categories of tools:
+TestCompass supports export-based integration with test management tools such as Azure DevOps, Jira, Zephyr and Xray. Generated test scenarios can be exported in structured formats and imported into compatible tools, depending on their import capabilities and requirements.
 
 ### Azure DevOps
 - import generated test scenarios into Azure Test Plans
@@ -60,12 +65,11 @@ can be used with TestCompass.
 
 ---
 
-## Integration Philosophy
+### Export Formats
+TestCompass supports widely used export formats such as:
 
-TestCompass follows three principles for integrations:
-
-### 1. Open Formats
-All exports use open, text-based, tool-agnostic formats such as:
+### 1. Standard Export Formats
+TestCompass supports widely used export formats such as:
 - CSV
 - Excel
 - Gherkin
@@ -80,7 +84,7 @@ Because models are explicit and structured, exported artefacts retain:
 - test paths
 - boundary conditions
 
-This makes it easy to trace a test back to the model and the underlying requirement.
+These structured exports help teams maintain a connection between generated test scenarios and the underlying behavioural model. Traceability within external tools depends on their import capabilities and configuration.
 
 ### 3. Separation of Concerns
 TestCompass focuses on:
@@ -102,7 +106,7 @@ Integrations rely on the export formats provided by TestCompass. Each export for
 ---
 
 > **Key Takeaway**  
-> Integrations ensure that TestCompass fits naturally into existing workflows, enabling teams to benefit from early Model-Based Testing without having to replace their current toolchain.
+> TestCompass connects early Model-Based Testing with existing test management and development tools. By using structured export formats, teams can bring model-based test scenarios into their preferred workflows without replacing the tools they already use.
 
 ---
 
