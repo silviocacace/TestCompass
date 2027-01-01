@@ -82,9 +82,7 @@ To support this conversion process, James Bach created a Claude Code skill that 
 
 This community-contributed resource is particularly useful when adapting complex legacy diagrams or external Mermaid definitions for import into TestCompass.
 
-🔗 **[Download the TestCompass Claude Code Skill by James Bach](https://github.com/silviocacace/TestCompass)**
-
-🔗 **[Download James Bach Claude Code Skill](https://github.com/silviocacace/TestCompass/blob/master/tools/testcompass-claude-code-skill.zip)**
+🔗 **[Download the TestCompass Claude Code Skill by James Bach](https://github.com/silviocacace/TestCompass/blob/master/tools/testcompass-claude-code-skill.zip)**
 
 *Special thanks to James Bach for creating and sharing this skill with the TestCompass community.*
 
