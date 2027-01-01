@@ -1,3 +1,5 @@
+[← Back to Documentation Index](index.md)
+
 # Quick Start Guide (QSG)
 
 New to TestCompass? The interactive Quick Start Guide helps you get started with visual modelling and test scenario generation using the early Model-Based Testing (eMBT) approach.
