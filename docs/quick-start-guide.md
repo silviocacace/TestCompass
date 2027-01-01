@@ -29,4 +29,4 @@ Together, they help users get started with TestCompass and explore its capabilit
 
 ## Navigation
 
-⬅️ **Back to Documentation Index**
+⬅️ **[Back to Documentation Index](index.md)**
