@@ -2,10 +2,14 @@
 
 # Behavioural Modelling
 
-Modelling is the foundation of early Model-Based Testing (eMBT). In TestCompass, a model represents the intended behaviour of a system in a clear, structured, and explicit way. It serves as an **Intent-Driven shared thinking tool** for business and technical stakeholders, enabling early discovery of ambiguities, risks, and implicit assumptions.
+Behavioural modelling is the foundation of early Model-Based Testing (eMBT). TestCompass is an Intent-Driven Model-Based Testing tool that helps teams create simple, readable visual models of intended system behaviour.
+
+These models stimulate collaboration and communication between technical and non-technical stakeholders. By making decisions, alternative paths and expected outcomes visible, teams can challenge assumptions, explore risks and build shared understanding before formal test design begins.
+
+---
 
 > **Core Purpose**  
-> Modelling makes intended system behaviour explicit, replacing hidden assumptions with a shared visual reference that captures true stakeholder intent, drives early risk discovery, and enables automated, coverage-based test design.
+> Behavioural modelling helps teams explore intended system behaviour and make assumptions, decisions and expected outcomes visible. The visual model provides a shared reference for discussion, early risk discovery and systematic test scenario generation.
 
 This page explains the conceptual principles behind modelling in TestCompass and how models support systematic test generation, impact analysis, and collaborative understanding.
 
@@ -27,11 +31,11 @@ By externalising behaviour, teams can reason more clearly, validate stakeholder 
 
 ## Easy to Read & Quick to Master
 
-One of the greatest advantages of TestCompass is its extreme accessibility and intuitive design:
+TestCompass uses simple graphical models based on familiar flowchart principles, making modelling accessible to both technical and non-technical stakeholders.
 
-- **Readable by Everyone:** visual models acts as a shared language for everyone (both technical and non-technical stakeholders), including Product Owners, Business Analysts, Developers, and Testers.
-- **Near-Zero Learning Curve:** unlike traditional, highly technical MBT tools, TestCompass uses simple, standardized flowchart principles that anyone can understand and create within minutes.
-- **Fast and easy to use:** building and modifying models is fast, lightweight, and user-friendly, making it ideal for live refinement sessions, Three Amigos discussions, and active team collaboration.
+- **Readable by Everyone:** models provide a common visual language for Product Owners, Business Analysts, Developers and Testers.
+- **Easy to Learn:** a small set of recognisable symbols helps users understand and create models without requiring specialised modelling knowledge.
+- **Fast and Practical:** models can be created, discussed and refined during collaborative sessions such as refinement and Three Amigos meetings.
 
 ---
 
@@ -39,8 +43,8 @@ One of the greatest advantages of TestCompass is its extreme accessibility and i
 
 To lower the onboarding barrier even further, TestCompass includes **AI-Assisted Model Creation (AAMC)**:
 
-- **Instant Model Generation:** instead of starting from a blank canvas, teams can transform raw text like user stories, acceptance criteria, decision tables and structured formats like Mermaid diagrams, JSON, XML, decision tables, etc. into a fully structured visual test model draft within seconds.
-- **Human-in-the-Loop:** AAMC provides a solid concept model, allowing the team to focus immediately on refining logic, exploring edge cases, and validating business intent together.
+- **AI-Assisted Model Creation:** AAMC generates an initial visual test model from behavioural input such as user stories, acceptance criteria, decision tables, Mermaid diagrams, JSON or XML.
+- **Human Review:** the generated model is a starting point for discussion and refinement. Teams review the proposed behaviour, question assumptions and investigate missing information before using the model for test design.
 
 ➡️ **Learn more:** [AAMC – AI-Assisted Model Creation](aamc.md)
 
@@ -48,16 +52,16 @@ To lower the onboarding barrier even further, TestCompass includes **AI-Assisted
 
 ## Modelling Principles
 
-TestCompass uses a lightweight, expressive modelling style based on flowchart logic. The goal is not to create a complex architectural diagram, but to build a shared understanding of business intent.
+TestCompass uses a lightweight, expressive modelling style based on flowchart logic. The goal is not to create a complex architectural diagram, but to explore intended behaviour and build a shared understanding of business intent.
 
 Key principles:
 
-- **High-level abstraction:** models must remain understandable for both business and IT.
-- **Explicit decisions:** every decision is represented visually, making happy paths and alternative or unhappy paths fully visible.
-- **Clear outcomes:** each path leads to a result that reflects observable system behaviour.
-- **No hidden assumptions:** unclear logic or missing requirements are immediately exposed on the canvas.
-- **Iterative refinement:** models evolve as requirements become clearer.
-
+- **High-level abstraction:** models remain understandable for both technical and non-technical stakeholders.
+- **Explicit decisions:** decisions use clear Yes/No branches, making alternative behaviour and unanswered paths visible.
+- **Independent expected results:** Result Nodes represent expected outcomes or independent checks that a tester needs to verify in the System Under Test (SUT).
+- **Visible uncertainties:** missing information, unclear logic and assumptions can be captured and discussed rather than silently filled in.
+- **Iterative refinement:** models evolve as requirements and shared understanding become clearer.
+ 
 ---
 
 ## Node Types
@@ -67,7 +71,7 @@ TestCompass offers a focused set of node types to keep models simple, expressive
 - **Start:** the entry point of the behaviour. A model always begins with exactly one Start node.
 - **Action / State:** represents an action or a state in the flow. Has exactly one outgoing transition.
 - **Decision:** represents a branching point with two explicit outcomes: `Yes` and `No`. Decision branches are classified as test paths and form the basis for mathematical coverage generation.
-- **Result:** represents an expected outcome or observable effect.
+- **Result:** represents an expected outcome or independent check that a tester must verify in the System Under Test (SUT).
 - **End:** represents the termination of a path. A model must contain at least one End node.
 - **Sticky Notes (In-Tool Discovery):** dedicated nodes used during collaborative Example Mapping or Feature Mapping sessions directly on the canvas to capture rules, examples, triggers, and open questions.
 - **Comment / Balloon Nodes:** used to capture questions, ambiguities, or open risks. Comments serve as review prompts, or are generated during AI reflection loops with AAMR.
@@ -173,7 +177,7 @@ TestCompass supports open, text-based modelling through Mermaid:
 ---
 
 > **Key Takeaway**  
-> Modelling in TestCompass is designed for everyone, combining an intuitive visual canvas, zero learning curve, in-tool discovery, and AI assistance to turn business intent into complete, coverage-based test specifications.
+> TestCompass makes behavioural modelling accessible through simple visual models, collaborative discovery and AI-assisted model creation. As part of Intent-Driven early Model-Based Testing, these models help teams explore intended behaviour, uncover risks and build shared understanding, while supporting systematic test scenario generation, coverage and impact analysis.
 
 ---
 
