@@ -1,8 +1,9 @@
 [← Back to Documentation Index](index.md)
 
 # Export Formats
+TestCompass is a Model-Based Testing tool that supports the early Model-Based Testing (eMBT) approach. It allows teams to export visual behavioural models and generated test scenarios into different formats, including Excel, Gherkin, CSV, Mermaid, PNG and the native TCModel format.
 
-TestCompass transforms explicit behavioural models into structured test scenarios that can be reviewed, shared, and used in different testing workflows.
+These export options help teams share models, review test scenarios, collaborate with technical and non-technical stakeholders, and connect their model-based test design activities with existing testing tools and workflows.
 
 > **Core Purpose**  
 > Choosing the right export format ensures that your modelled behaviour translates smoothly into actionable test artifacts, whether for human review, BDD automation, or test management systems.
@@ -132,8 +133,9 @@ For more information, see:
 
 ---
 
-> **Key Takeaway**  
-> Flexible export formats ensure that TestCompass models connect easily to your team's existing tools and daily testing routines.
+> **Key Takeaway**
+>
+> TestCompass connects visual Model-Based Testing with existing testing workflows. By exporting behavioural models and generated test scenarios in different formats, teams can share their work, support collaboration and continue testing using their preferred tools.****
 
 ---
 
