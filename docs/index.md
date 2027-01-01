@@ -111,6 +111,5 @@ Today, eMBT is applied in professional corporate environments and incorporated i
 
 ---
 
-> > **Summary**
->
+>  **Summary**
 > TestCompass supports early Model-Based Testing by connecting visual modelling, collaboration, AI-assisted exploration and systematic test design. It helps teams understand intent, question assumptions, uncover risks and build shared understanding, while supporting test scenario generation, coverage and impact analysis.
